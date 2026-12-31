@@ -1,9 +1,9 @@
 {
- "version": "1.0.3",
- "size": 1303319,
- "sha256": "c55b7469392b6f1b1cab9fb11eeaeaecc0f26e3eed1a329914c779a8fa0a66fa",
+ "version": "1.0.4",
+ "size": 1302703,
+ "sha256": "7f84f1baffa394d06c8f01a62314bf350f37466fe8fb90ee0527dc67e472588b",
  "notes": [
-  "Client .edf files are encrypted by DevKit itself: EdfCrypt.exe is no longer needed"
+  "BUILD PARSER always encrypts the client .edf files, the option was removed"
  ],
- "sig": "yC+udx5x/iymaoViaC1pT6IopoBNGq6X/mayZCORN+b7j0xDDbFaFrtpao25KqaF0LBl3o/r0HffQ/BNtjTMAA=="
+ "sig": "JQSgfRnL+/qI/psyHShv6aQfHutyjlg4C81YyiyxB39Uc5tSoDTTdJmEYKnrXM8o+re/MzZjE47XYKzwgVzXBw=="
 }
