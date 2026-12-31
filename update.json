@@ -1,12 +1,9 @@
 {
- "version": "1.0.1",
- "size": 1303157,
- "sha256": "4a94260a2a5e18e64ca4834e587c695e4df03399a00b398d500a759e930f7c0c",
+ "version": "1.0.3",
+ "size": 1303319,
+ "sha256": "c55b7469392b6f1b1cab9fb11eeaeaecc0f26e3eed1a329914c779a8fa0a66fa",
  "notes": [
-  "New menu Updates: DevKit finds and installs new versions by itself",
-  "New menu How To Use",
-  "New Resource Editor, and Resource.edf in BUILD PARSER",
-  "CombineTable.xlsx can be edited, and ItemCombine.edf can be built"
+  "Client .edf files are encrypted by DevKit itself: EdfCrypt.exe is no longer needed"
  ],
- "sig": "gkid3X0wB6vWCiX24m/nrOz2+IhK476+ZHuoky0X3gVncRZYItwHUXZU4yeltqlOZl1R/SOBBzAHkIkfizPQCQ=="
+ "sig": "yC+udx5x/iymaoViaC1pT6IopoBNGq6X/mayZCORN+b7j0xDDbFaFrtpao25KqaF0LBl3o/r0HffQ/BNtjTMAA=="
 }
