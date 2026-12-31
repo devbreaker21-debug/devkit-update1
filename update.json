@@ -1,9 +1,9 @@
 {
- "version": "1.0.4",
- "size": 1302703,
- "sha256": "7f84f1baffa394d06c8f01a62314bf350f37466fe8fb90ee0527dc67e472588b",
+ "version": "1.0.5",
+ "size": 1302401,
+ "sha256": "430a34c0cd1e951c513c0ba160c0d9dd0927d4667ef4338e053ba7e49e7db8dc",
  "notes": [
-  "BUILD PARSER always encrypts the client .edf files, the option was removed"
+  "Updates shows whether the update server is connected"
  ],
- "sig": "JQSgfRnL+/qI/psyHShv6aQfHutyjlg4C81YyiyxB39Uc5tSoDTTdJmEYKnrXM8o+re/MzZjE47XYKzwgVzXBw=="
+ "sig": "Zhh3/A9nG8CukaXu3UlnE24/0JhXeNxIq9q+CUPKMiowR4hLNSUyMizi+Q8qK+BeJFuxqihw9NJI9GWQ6WxnAQ=="
 }
