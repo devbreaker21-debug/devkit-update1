@@ -1,9 +1,10 @@
 {
- "version": "1.0.18",
- "size": 1370827,
- "sha256": "b8507a0e4c59e5111827a50207b8ce17e7bc3e0de2ec39e28687415c13db52d6",
+ "version": "1.0.30",
+ "size": 1491109,
+ "sha256": "952437c046e396659698d1d7f449e8e4b3d82fa8bbc888bdcaf19ecd46ca0469",
  "notes": [
-  "Icon Manager: the default size of one icon is 64 pixels"
+  "DevKit now refuses to run if one of its own program files was changed",
+  "Optional online licence check: a licence the publisher turns off stops working, even on the computer it was made for"
  ],
- "sig": "wza4EQtwxWs42otUIucvb8jgJzOFk9cJwUMbJ9GKpq8yVsbYYSNB6Clt4483d8oyagwMILh1PxVGQC1YVuW7Cg=="
+ "sig": "2bOn2F11PYnGhTijQTeTkpHKE3HnRoUF/FsBr6IkRFZqHWyggV6/AFN1SunEjt6wxqhKV/gAynbzRy00sih2DA=="
 }
