@@ -1,9 +1,10 @@
 {
- "version": "1.0.12",
- "size": 1355537,
- "sha256": "e96ef7cf6578a8b93aceaf875fc18fde57c9d721f9b59b1724264be5d83063d9",
+ "version": "1.0.14",
+ "size": 1369491,
+ "sha256": "f4706a8ed336bc3a07fdaaf266fbc352c8833d59c75c60266be2a22c39bb3441",
  "notes": [
-  "Minimap .dds files can be edited in Map Editor: export as PNG, replace the picture, restore the original"
+  "New menu IconSPR Map: one place to load the minimap folder, see all pictures and edit them",
+  "The folder MapSpr beside DevKit.exe is the default in every project"
  ],
- "sig": "ijeOwaCzfu/6MQfMYHdLay/quDoitw1YpzuSHdi59beWe0KMQy/xvxiFX+uPCvp2h80LkUVl6tUCOuP8in39Ag=="
+ "sig": "Een5Q6XpQc0cGhg90tfWq4V+e2BB2/vJNHJR072IxuB0jW+hL+Mu7qvgnEIsAzTTYNHR5EujKYOgocCczGwuAw=="
 }
