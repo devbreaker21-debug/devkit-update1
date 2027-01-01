@@ -1,10 +1,9 @@
 {
- "version": "1.0.14",
- "size": 1369491,
- "sha256": "f4706a8ed336bc3a07fdaaf266fbc352c8833d59c75c60266be2a22c39bb3441",
+ "version": "1.0.18",
+ "size": 1370827,
+ "sha256": "b8507a0e4c59e5111827a50207b8ce17e7bc3e0de2ec39e28687415c13db52d6",
  "notes": [
-  "New menu IconSPR Map: one place to load the minimap folder, see all pictures and edit them",
-  "The folder MapSpr beside DevKit.exe is the default in every project"
+  "Icon Manager: the default size of one icon is 64 pixels"
  ],
- "sig": "Een5Q6XpQc0cGhg90tfWq4V+e2BB2/vJNHJR072IxuB0jW+hL+Mu7qvgnEIsAzTTYNHR5EujKYOgocCczGwuAw=="
+ "sig": "wza4EQtwxWs42otUIucvb8jgJzOFk9cJwUMbJ9GKpq8yVsbYYSNB6Clt4483d8oyagwMILh1PxVGQC1YVuW7Cg=="
 }
