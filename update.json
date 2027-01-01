@@ -1,9 +1,10 @@
 {
- "version": "1.0.5",
- "size": 1302401,
- "sha256": "430a34c0cd1e951c513c0ba160c0d9dd0927d4667ef4338e053ba7e49e7db8dc",
+ "version": "1.0.9",
+ "size": 1324090,
+ "sha256": "7336a9a03081ba394fe5bd9ec53c8289ed7abd05658934c91902e930c3d44ad2",
  "notes": [
-  "Updates shows whether the update server is connected"
+  "New SkillForce Editor for Skill, ClassSkill, Force and BulletItemEffect",
+  "BUILD PARSER builds SkillForce.edf and NDSkillForce.edf for the client"
  ],
- "sig": "Zhh3/A9nG8CukaXu3UlnE24/0JhXeNxIq9q+CUPKMiowR4hLNSUyMizi+Q8qK+BeJFuxqihw9NJI9GWQ6WxnAQ=="
+ "sig": "eHjmTN8qr1N1/eBllN9LEPPXl86ywXz0ZKByQtDSDWadRB/6MRl4bhMsgwos2+iJYReaAzKg9bHnoa8kcByFAw=="
 }
