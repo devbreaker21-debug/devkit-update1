@@ -1,10 +1,9 @@
 {
- "version": "1.0.30",
- "size": 1491109,
- "sha256": "952437c046e396659698d1d7f449e8e4b3d82fa8bbc888bdcaf19ecd46ca0469",
+ "version": "1.0.43",
+ "size": 1583516,
+ "sha256": "c1f8ddcd8e332076ca308763321f26795c29c6330f8c7378882c0b602657c53c",
  "notes": [
-  "DevKit now refuses to run if one of its own program files was changed",
-  "Optional online licence check: a licence the publisher turns off stops working, even on the computer it was made for"
+  "Combine Simulator: combine 10, 50 or 100 times with one click"
  ],
- "sig": "2bOn2F11PYnGhTijQTeTkpHKE3HnRoUF/FsBr6IkRFZqHWyggV6/AFN1SunEjt6wxqhKV/gAynbzRy00sih2DA=="
+ "sig": "599p9+XGWXZya5Qf5XoTXklYbszZ6sjSLdzmQPdZhBP6yS61JYtgQN6eUSOvlK9vy2kK+SMAXWOLg2zLyNWIBQ=="
 }
