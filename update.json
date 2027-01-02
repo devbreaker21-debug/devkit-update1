@@ -1,9 +1,10 @@
 {
- "version": "1.0.45",
- "size": 1830811,
- "sha256": "784e6e297f45ac3a08f27d222443a2490a1602d39305bea9855d4b471140aefe",
+ "version": "1.0.47",
+ "size": 1847055,
+ "sha256": "da8334bf4ab6c9ffe18663ec6510091e3a18fab0b7c4161d7af9556a860f4878",
  "notes": [
-  "Logs: Update Logs shows what is new in the version you use; the new tab Previous Versions lists every older version"
+  "Select cells as in Excel: Ctrl + Shift + ↓ selects to the end of the data, Ctrl + ↓ jumps there; the other arrows work the same way",
+  "Shift + click or drag: the table scrolls by itself when the mouse goes past its edge"
  ],
- "sig": "Ql2sr1yOdd6fykoWdtzE0e74268zDD5K42ueYbj+cfCK4zj7u8BOt/gNfpCuAZprdUiZOB1vCDk1x7GT6jQ0CA=="
+ "sig": "fTpgr0yf3WbK/HAatE1XQZWnU/GGDoYM/K4mXaI3awAsuA4OSl9y0Wns8+sNsnjuQMXKs8pbau08B0EBaPfdCQ=="
 }
