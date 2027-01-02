@@ -1,10 +1,9 @@
 {
- "version": "1.0.44",
- "size": 1825119,
- "sha256": "79bd7bda79d45bcb02e9afbe91d4bcf378514bc456e4238c7f7c628bdb05e8ea",
+ "version": "1.0.45",
+ "size": 1830811,
+ "sha256": "784e6e297f45ac3a08f27d222443a2490a1602d39305bea9855d4b471140aefe",
  "notes": [
-  "New menu Language: Bahasa Indonesia, English, Filipino, 中文 and Русский",
-  "Only menus and information change language; your Excel files and their data stay as they are"
+  "Logs: Update Logs shows what is new in the version you use; the new tab Previous Versions lists every older version"
  ],
- "sig": "5GHYfRq1boiM37cv9OiKDyTLnZW1Br3GDDhDc6DinlsDgXYKJDjux7MRWsEM7Uac7Hay8k3SsBbaKU0oP+WDDQ=="
+ "sig": "Ql2sr1yOdd6fykoWdtzE0e74268zDD5K42ueYbj+cfCK4zj7u8BOt/gNfpCuAZprdUiZOB1vCDk1x7GT6jQ0CA=="
 }
