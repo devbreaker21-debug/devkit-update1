@@ -1,9 +1,10 @@
 {
- "version": "1.0.43",
- "size": 1583516,
- "sha256": "c1f8ddcd8e332076ca308763321f26795c29c6330f8c7378882c0b602657c53c",
+ "version": "1.0.44",
+ "size": 1825119,
+ "sha256": "79bd7bda79d45bcb02e9afbe91d4bcf378514bc456e4238c7f7c628bdb05e8ea",
  "notes": [
-  "Combine Simulator: combine 10, 50 or 100 times with one click"
+  "New menu Language: Bahasa Indonesia, English, Filipino, 中文 and Русский",
+  "Only menus and information change language; your Excel files and their data stay as they are"
  ],
- "sig": "599p9+XGWXZya5Qf5XoTXklYbszZ6sjSLdzmQPdZhBP6yS61JYtgQN6eUSOvlK9vy2kK+SMAXWOLg2zLyNWIBQ=="
+ "sig": "5GHYfRq1boiM37cv9OiKDyTLnZW1Br3GDDhDc6DinlsDgXYKJDjux7MRWsEM7Uac7Hay8k3SsBbaKU0oP+WDDQ=="
 }
