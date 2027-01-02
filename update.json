@@ -1,9 +1,9 @@
 {
- "version": "1.0.51",
- "size": 1859595,
- "sha256": "dd63ed27d270135d004b6cf38f2d74210a49901353019359752f1e82c67bda95",
+ "version": "1.0.54",
+ "size": 1924808,
+ "sha256": "e4d3bbec8b9a2f61a8b02a5aec6cb3dce0ec0f8b11f9675323a78d36dfc91a95",
  "notes": [
-  "Resource Item: Eff1 to Eff5 are lists with the meaning of each effect code; the file keeps the number"
+  "New menu Initialize Setting: ServerRate.ini, PvpCashPoint.ini, EventSet.ini and EventSetLooting.ini in one window; the default folder is Initialize beside DevKit.exe"
  ],
- "sig": "2hKhPZTlmdzQ8JqrCVycj1pFBJcLUcGA1fHQvQjzRmsEm/xqy8CbVN2BEZxV8Wuu52zKm99mjAIt6QdYByJvBg=="
+ "sig": "vbSAdWIMEBFKc0i47BGmJW5WtomEe3FAmOZ2IEAohavO7bUBryYJzieMuE3W76uw+mO0R+Otld0JDwUlkIJOCg=="
 }
